@@ -29,3 +29,4 @@ kaggle project link
 
 https://www.kaggle.com/datasets/shivamb/netflix-shows
  
+https://roadmap.sh/projects/cleaning-netflix-dataset
