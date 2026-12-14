@@ -24,3 +24,8 @@ Files
 
 Conclusion
 The dataset was cleaned and prepared for further analysis.
+
+kaggle project link
+
+https://www.kaggle.com/datasets/shivamb/netflix-shows
+ 
